@@ -1,54 +1,28 @@
 {
-  "generated_at": "2026-08-29T22:18:19.236484",
+  "generated_at": "2026-11-29T17:12:04.097013",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
     {
-      "activity_id": "i176095551",
-      "date": "2026-08-15",
-      "type": "Ride",
-      "name": "Warszawa Kolarstwo szosowe",
-      "interval_summary": [
-        "1x 12s 325w"
-      ],
+      "activity_id": "i216152838",
+      "date": "2026-11-29",
+      "type": "VirtualRide",
+      "name": "Kolarstwo w pomieszczeniu",
+      "interval_summary": null,
       "intervals": [
         {
           "type": "RECOVERY",
-          "duration_secs": 382,
-          "avg_power": 101,
-          "max_power": 440,
-          "avg_hr": 103,
-          "max_hr": 108,
-          "avg_cadence": 77.38482,
-          "zone": 2,
-          "training_load": 3.3985412,
-          "decoupling": -20.583485
-        },
-        {
-          "type": "WORK",
-          "label": "12s@325w84rpm",
-          "duration_secs": 12,
-          "avg_power": 325,
-          "max_power": 373,
-          "avg_hr": 107,
-          "max_hr": 112,
-          "avg_cadence": 84.416664,
-          "zone": 7,
-          "training_load": 0.18340176,
-          "decoupling": 17.921831
-        },
-        {
-          "type": "RECOVERY",
-          "duration_secs": 11692,
-          "avg_power": 60,
-          "max_power": 497,
-          "avg_hr": 95,
-          "max_hr": 129,
-          "avg_cadence": 40.778896,
+          "duration_secs": 1878,
+          "avg_power": 98,
+          "max_power": 137,
+          "avg_hr": 112,
+          "max_hr": 126,
+          "avg_cadence": 84.16315,
           "zone": 1,
-          "training_load": 34.10585
+          "training_load": 15.748938,
+          "decoupling": 11.312141
         }
       ]
     }
