@@ -1,28 +1,49 @@
 {
-  "generated_at": "2026-12-13T12:12:46.658571",
+  "generated_at": "2026-12-15T15:01:33.979864",
   "version": "3.112",
   "script_hash": "a60c2ee19b34",
   "scan_hours": 72,
   "retention_days": 14,
   "activities": [
     {
-      "activity_id": "i216152838",
-      "date": "2026-11-29",
+      "activity_id": "i222896983",
+      "date": "2026-12-15",
       "type": "VirtualRide",
       "name": "Kolarstwo w pomieszczeniu",
       "interval_summary": null,
       "intervals": [
         {
           "type": "RECOVERY",
-          "duration_secs": 1878,
-          "avg_power": 98,
-          "max_power": 137,
-          "avg_hr": 112,
-          "max_hr": 126,
-          "avg_cadence": 84.16315,
+          "duration_secs": 1711,
+          "avg_power": 89,
+          "max_power": 162,
+          "avg_hr": 111,
+          "max_hr": 121,
+          "avg_cadence": 82.56503,
           "zone": 1,
-          "training_load": 15.748938,
-          "decoupling": 11.312141
+          "training_load": 11.4375,
+          "decoupling": 3.8641176
+        }
+      ]
+    },
+    {
+      "activity_id": "i222896158",
+      "date": "2026-12-15",
+      "type": "VirtualRide",
+      "name": "Cycling",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1721,
+          "avg_power": 90,
+          "max_power": 152,
+          "avg_hr": 111,
+          "max_hr": 121,
+          "avg_cadence": 82.34853,
+          "zone": 1,
+          "training_load": 11.825115,
+          "decoupling": 4.534376
         }
       ]
     }
